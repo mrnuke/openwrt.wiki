@@ -12,6 +12,7 @@
 ## PCB image
 
 ![tp-sg2008p-top-pcb](https://user-images.githubusercontent.com/2610559/178882168-f4cba27e-b152-4660-b129-3ac49d98b8f6.jpg)
+![tp-sg2008p-pcb-back](https://user-images.githubusercontent.com/2610559/179830158-2abe022a-5fd2-48bf-bffc-80abcb8a9853.jpg)
 
 ## PCB reworks
 
