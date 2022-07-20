@@ -1,8 +1,8 @@
 ## Device specs
 
 * SOC: RTL8380(?) suspected, but not sure
-* DRAM: 256MB DDR 3 - Samsung K4B2G1636f-BYMA
-* Flash 32MB GigaDevice 25Q256-DF1R
+* DRAM: 256MB DDR3 - Varies (Samsung K4B2G1636f-BYMA and Nanya observed in the wild)
+* Flash 32MB - Varies (GigaDevice 25Q256-DF1R and Winbond observed in the wild)
 * GPIO expander -  RTL8231
 * PSE - TPS23861 Quad Port 802.3at PSE Controller
 * Ethernet:
