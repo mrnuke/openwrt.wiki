@@ -31,3 +31,8 @@ To add a RESET button, populate the following components:
 When the system is in RESET, the ROM is held in reset as well. This makes it impossible to use an external programmer withouth removing the ROM chip. To disable the ROM reset
 
 * Temporarily remove R486
+
+### RESET and watchdog circuit
+
+![TL-SG2008P reset and watchdog](https://user-images.githubusercontent.com/2610559/180612847-17651d75-43db-41b4-9c94-cf8a3e9b3c9a.svg)
+
