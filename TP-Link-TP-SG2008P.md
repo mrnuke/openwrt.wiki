@@ -59,3 +59,28 @@ Upon extracting the squashfs image of firmware 1.0.2, a number of JSON files can
 | TL_SG3428MP	| 19BF7653DF8A47C7ED94DE813AD4AAFC
 | TL_SL2428P_V4	| CA4B51F7378F0730F8583780F0E4C3FB
 
+#### Support list from vendor image
+
+Dumping vendor images yields the following support list:
+
+``` JSON
+    "support-list":[
+        {"productId":"0B1E5EAA7C96DEB0AD0A8A3F64822D7A", "name": "TL_SG2218", "sw_version": "0x010102", "fl_version": "0x010300", "img_flag": "0x8"},
+        {"productId":"505F5966B05D5A4B444F015CB8743D90", "name": "TL_SL2428P_V4", "sw_version": "0x041403", "fl_version": "0x010300", "img_flag": "0x06"},
+        {"productId":"49C37E77944FA5C3287525063A486A98", "name": "TL_SG3428", "sw_version": "0x010102", "fl_version": "0x010300", "img_flag": "0x8"},
+        {"productId":"DA53812C51C22AF58F0B1FC82B99F6ED", "name": "TL_SG3428MP", "sw_version": "0x010102", "fl_version": "0x010300", "img_flag": "0x8"},
+        {"productId":"9A19F2AD4603805F90E6E0B089AA3FA1", "name": "TL_SG2008", "sw_version": "0x030002", "fl_version": "0x010300", "img_flag": "0x8"},
+        {"productId":"A488075FB4900102F58FCF472F628EA2", "name": "TL_SG2210P", "sw_version": "0x031402", "fl_version": "0x010300", "img_flag": "0xa"},
+        {"productId":"F872968B2E16D0C650FD4A5F8C78D0AF", "name": "TL_SG3210", "sw_version": "0x030002", "fl_version": "0x010300", "img_flag": "0xb"},
+        {"productId":"DB3F08FC1CB62F3D72859E8538E5FB99", "name": "OS_8G_60W", "sw_version": "0x010002", "fl_version": "0x010300", "img_flag": "0x8"},
+        {"productId":"4F3EB82555998A2A9E4B42F4251FDE31", "name": "OS_8G_150W", "sw_version": "0x010002", "fl_version": "0x010300", "img_flag": "0x8"},
+        {"productId":"47B3190BD5D3BBD68BCD6914DAE1456B", "name": "OS_24G_250W", "sw_version": "0x010102", "fl_version": "0x010300", "img_flag": "0x8"},
+        {"productId":"95FBF0B32981651C7B757D65B068DA60", "name": "TL_SG2210P_V4", "sw_version": "0x040001", "fl_version": "0x010300", "img_flag": "0x0"},
+        {"productId":"C5A6C9324776E6D0F8DD5A11458551A0", "name": "TL_SG2008P_V2", "sw_version": "0x020001", "fl_version": "0x010300", "img_flag": "0x0"},
+        {"productId":"6E3834D359FD6BE0625ADEAF9FB0C249", "name": "TL_SG2008_V4", "sw_version": "0x040001", "fl_version": "0x010300", "img_flag": "0x0"},
+        {"productId":"3DA120463465AD0814A40E6672DAD4FF", "name": "TL_SG2428P_V2", "sw_version": "0x020001", "fl_version": "0x010300", "img_flag": "0x0"},
+        {"productId":"EEE2FE2E05CFD3AA87779D1EC1EF9B39", "name": "TL_SG2210MP_V2", "sw_version": "0x020001", "fl_version": "0x010300", "img_flag": "0x0"},
+        {"productId":"C6685B62EA75065888AECABFA0A4DA04", "name": "TL_SG2428P_V4", "sw_version": "0x040000", "fl_version": "0x010300", "img_flag": "0x0"}
+    ]
+
+```
